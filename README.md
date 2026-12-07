@@ -46,8 +46,13 @@ Appie combines file copying and symbolic linking to relocate application directo
 
 ## Project Status
 
-This project was developed as a C# application to explore Windows file management, command-line automation, and symbolic link functionality.
+Appie is currently under development, with plans to expand its capabilities beyond manual application relocation.
 
-## License
+## Planned Features
 
-Add your preferred license here if you intend to distribute the project publicly.
+**Application Detection** – Automatically detect runnable applications installed on the user's PC.
+**File Size Analysis** – Retrieve and display the storage size of detected applications.
+**Directory Detection** – Identify and display the installation directory of each detected application.
+**Application Management** – Provide users with a centralized list of detected applications for easier selection and relocation.
+
+These planned improvements aim to make Appie a more convenient and comprehensive application relocation tool.
